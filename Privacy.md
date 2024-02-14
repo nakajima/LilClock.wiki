@@ -1,0 +1,1 @@
+Lil Clock does not collect any of your information.
